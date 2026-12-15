@@ -1,0 +1,17 @@
+{
+  "name": "staff-engineer-skill",
+  "owner": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
+  "metadata": {
+    "description": "A staff-engineer review skill for Claude Code.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "staff-engineer",
+      "source": "./",
+      "description": "Staff-engineer-level review of a PR, MR, branch or diff: ticket intent, system context, production risks and the bigger picture.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}
