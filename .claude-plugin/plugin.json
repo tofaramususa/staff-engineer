@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "Staff-engineer-level review of a PR, MR, branch or diff: ticket intent, system context, production risks and the bigger picture.",
   "author": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
-  "homepage": "https://github.com/tofaramususa/staff-engineer-skill",
-  "repository": "https://github.com/tofaramususa/staff-engineer-skill",
+  "homepage": "https://github.com/tofaramususa/staff-engineer",
+  "repository": "https://github.com/tofaramususa/staff-engineer",
   "license": "MIT",
   "keywords": ["code-review", "pull-request", "staff-engineer", "skills"]
 }

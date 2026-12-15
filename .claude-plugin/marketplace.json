@@ -1,5 +1,5 @@
 {
-  "name": "staff-engineer-skill",
+  "name": "staff-engineer",
   "owner": { "name": "tofaramususa", "url": "https://github.com/tofaramususa" },
   "metadata": {
     "description": "A staff-engineer review skill for Claude Code.",

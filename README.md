@@ -22,15 +22,15 @@ The review is read-only. It won't edit code, push, comment or move tickets unles
 In Claude Code:
 
 ```
-/plugin marketplace add tofaramususa/staff-engineer-skill
-/plugin install staff-engineer@staff-engineer-skill
+/plugin marketplace add tofaramususa/staff-engineer
+/plugin install staff-engineer@staff-engineer
 ```
 
 Or from your shell:
 
 ```sh
-claude plugin marketplace add tofaramususa/staff-engineer-skill
-claude plugin install staff-engineer@staff-engineer-skill
+claude plugin marketplace add tofaramususa/staff-engineer
+claude plugin install staff-engineer@staff-engineer
 ```
 
 ### Manually
@@ -38,10 +38,10 @@ claude plugin install staff-engineer@staff-engineer-skill
 Copy the skill folder into your personal skills folder, or into a project's skills folder:
 
 ```sh
-git clone https://github.com/tofaramususa/staff-engineer-skill
-cp -r staff-engineer-skill/skills/staff-engineer ~/.claude/skills/        # every project
+git clone https://github.com/tofaramususa/staff-engineer
+cp -r staff-engineer/skills/staff-engineer ~/.claude/skills/        # every project
 # or
-cp -r staff-engineer-skill/skills/staff-engineer .claude/skills/          # this project only
+cp -r staff-engineer/skills/staff-engineer .claude/skills/          # this project only
 ```
 
 ## Usage
