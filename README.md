@@ -54,6 +54,21 @@ Ask in plain words, for example:
 
 You can also run it directly with `/staff-engineer` (or `/staff-engineer:staff-engineer` when it's installed as a plugin).
 
+## Example
+
+Run on a merged PR that fixed double page loads and noisy analytics events in a Next.js search app (trimmed):
+
+> **Verdict:** Ready to merge. The fix targets the real cause (a stale in-view value chained a second fetch), with before/after measurements.
+>
+> **Should fix**
+> - A search that fails and then succeeds on Retry never sends `search_completed`: the dedupe key is set on failure, so recovered searches are undercounted.
+>
+> **What could go wrong in production**
+> - `results_count` now reports the API's capped candidate count instead of results loaded, and the analytics docs still describe the old meaning, so any "average results" chart shifts on deploy day.
+>
+> **Bigger picture**
+> - A failed next-page load replaces the whole grid with the error box (pre-existing): users lose results they were reading.
+
 ## Make it yours
 
 The skill works best once you teach it your system. Fork it and add your own invariants to section 4 of [`SKILL.md`](skills/staff-engineer/SKILL.md): shared packages, event-routing hops, tenancy rules, database conventions and test commands. Project-specific rules can also live in your repo's `CLAUDE.md` or `.claude/rules/`, which the skill reads.
